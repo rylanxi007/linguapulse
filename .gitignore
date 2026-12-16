@@ -1,0 +1,47 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+backend/.venv/
+backend/venv/
+**/__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Builds & caches
+dist/
+frontend/dist/
+*.tsbuildinfo
+
+# Environment files & secrets (never commit real keys!)
+.env
+.env.*
+!.env.example
+!backend/.env.example
+!frontend/.env.example
+*SecretKey*.csv
+*.pem
+*.key
+
+# Local databases
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+backend/data/*
+!backend/data/.gitkeep
+
+# Release archives, patches & backups
+patches/
+backups/
+*.zip
+*.tar.gz
+*.tgz
+
+# Logs, IDE & OS files
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

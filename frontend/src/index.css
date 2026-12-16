@@ -1,0 +1,169 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif-display: "Fraunces", Georgia, "Noto Serif SC", serif;
+  --font-sans: "Plus Jakarta Sans", "Noto Sans SC", -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --color-canvas: #F6F7F9;
+  --color-surface: #FFFFFF;
+  --color-surface-soft: #F2F4F7;
+  --color-ink: #132E35;
+  --color-ink-muted: #7F8C99;
+  --color-accent: #FF8A2B;
+  --color-accent-hover: #ED7B1D;
+  --color-accent-soft: #FFF3E8;
+  --color-honey: #F2B950;
+  --color-sage: #2A8579;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #EBEEF2;
+    color: #132E35;
+    scroll-behavior: smooth;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: #EBEEF2;
+  }
+}
+
+.app-shell-canvas {
+  background-color: #F6F7F9;
+}
+
+.font-editorial {
+  font-family: var(--font-serif-display);
+}
+
+.font-code {
+  font-family: var(--font-mono);
+}
+
+/* EchoLingo-inspired soft elevated white card */
+.echo-card {
+  background-color: #FFFFFF;
+  border-radius: 26px;
+  box-shadow: 0 8px 28px -12px rgba(19, 46, 53, 0.08), 0 1px 3px rgba(19, 46, 53, 0.03);
+}
+
+/* 3D Card Flip Utilities */
+.flip-perspective {
+  perspective: 1200px;
+}
+
+.flip-card-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transform-style: preserve-3d;
+  transition: transform 0.62s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.flip-card-inner.is-flipped {
+  transform: rotateY(180deg);
+}
+
+.flip-card-face {
+  position: absolute;
+  inset: 0;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+.flip-card-back {
+  transform: rotateY(180deg);
+}
+
+@keyframes fadeSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-up {
+  animation: fadeSlideUp 0.36s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@keyframes cardDropIn {
+  from {
+    opacity: 0;
+    transform: translateY(16px) scale(0.95) rotate(-4deg);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1) rotate(-2.2deg);
+  }
+}
+
+.animate-card-drop {
+  animation: cardDropIn 0.42s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@keyframes caretBlink {
+  0%, 48% {
+    opacity: 1;
+  }
+  52%, 100% {
+    opacity: 0.15;
+  }
+}
+
+.streaming-caret {
+  display: inline-block;
+  width: 6px;
+  height: 14px;
+  margin-left: 3px;
+  vertical-align: -2px;
+  border-radius: 3px;
+  background-color: #FF8A2B;
+  animation: caretBlink 0.9s ease-in-out infinite;
+}
+
+@keyframes dotBounce {
+  0%, 80%, 100% {
+    transform: translateY(0);
+    opacity: 0.4;
+  }
+  40% {
+    transform: translateY(-3px);
+    opacity: 1;
+  }
+}
+
+.thinking-dot {
+  animation: dotBounce 1.2s ease-in-out infinite;
+}
+
+::-webkit-scrollbar {
+  width: 4px;
+  height: 4px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(19, 46, 53, 0.14);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(19, 46, 53, 0.28);
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
