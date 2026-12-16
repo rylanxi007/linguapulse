@@ -5,6 +5,52 @@
 
 ---
 
+## 界面预览
+
+### 移动端核心体验
+
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <img src="docs/screenshots/01-landing.png" alt="首页与人格测评入口" width="240" /><br />
+      <sub><b>首页 · 多语种人格测评入口</b></sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="docs/screenshots/02-assistant.png" alt="全站联动流式 AI 外语伴学" width="240" /><br />
+      <sub><b>AI 助手 · 全站足迹联动流式陪练</b></sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="docs/screenshots/03-impromptu.png" alt="录音自评诊断与计时即兴表达" width="240" /><br />
+      <sub><b>即兴练 · 录音自评与自由说</b></sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="33%">
+      <img src="docs/screenshots/04-library.png" alt="表达素材库一二级分类" width="240" /><br />
+      <sub><b>表达素材库 · 一二级分类与朗读</b></sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="docs/screenshots/05-flashcards.png" alt="3D 翻面抽卡背诵" width="240" /><br />
+      <sub><b>批量背诵 · 堆叠 3D 翻面闪卡</b></sub>
+    </td>
+    <td align="center" width="33%">
+      <br />
+      <b>全站纯色暖白编排</b><br /><br />
+      <sub>移动端优先设计 · 悬浮三栏底栏</sub><br />
+      <sub>Edge Neural TTS 示范朗读</sub><br />
+      <sub>支持英语 / 日语 / 西班牙语</sub>
+    </td>
+  </tr>
+</table>
+
+### 桌面端多语种管理后台（`/admin`）
+
+<p align="center">
+  <img src="docs/screenshots/06-admin.png" alt="多语种运营与大模型管理后台" width="900" />
+</p>
+
+---
+
 ## 核心特性
 
 1. **多语种情景式外语学习人格测评**

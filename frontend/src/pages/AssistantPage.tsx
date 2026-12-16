@@ -704,7 +704,7 @@ export const AssistantPage: React.FC = () => {
                       <span className="font-code rounded-md bg-[#FFF3E8] px-1.5 py-0.5 text-[10px] font-semibold text-[#D66A12]">
                         {msg.applied_profile.english_level} · {msg.applied_profile.mbti_type}
                       </span>
-                      {msg.applied_profile.strategy_tags.slice(0, 3).map((tag) => (
+                      {(msg.applied_profile.strategy_tags ?? []).slice(0, 3).map((tag) => (
                         <span
                           key={tag}
                           className={`rounded-md px-1.5 py-0.5 text-[10px] font-medium ${
